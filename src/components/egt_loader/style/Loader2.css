@@ -1,0 +1,26 @@
+/* HTML: <div class="loader"></div> */
+.loader2 {
+    width: 50px;
+    aspect-ratio: 1;
+    display: grid;
+    border: 4px solid #0000;
+    border-radius: 50%;
+    border-right-color: #661C1D;
+    animation: egt-loader 1s infinite linear;
+  }
+  .loader2::before,
+  .loader2::after {    
+    content: "";
+    grid-area: 1/1;
+    margin: 2px;
+    border: inherit;
+    border-radius: 50%;
+    animation: egt-loader 2s infinite;
+  }
+  .loader2::after {
+    margin: 8px;
+    animation-duration: 3s;
+  }
+  @keyframes egt-loader{ 
+    100%{transform: rotate(1turn)}
+  }

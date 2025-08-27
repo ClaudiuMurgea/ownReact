@@ -1,0 +1,19 @@
+.loader-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:0px;
+    left:0px;
+    width: 100vw !important;
+    height: 100vh;
+}
+
+p{
+    color: #dcdcdc;
+    font-weight: bold;
+    /* font-style: italic; */
+    margin-top: 15px !important;
+    letter-spacing: 3px;
+}
